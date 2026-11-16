@@ -9,6 +9,8 @@ import numpy
 from PIL import Image
 from pathlib import Path
 from enum import Enum
+## 自定义库
+from debug_system.debug_system import Debug_System 
 
 ## 当前python绝对路径
 THIS_FILE = Path(__file__).resolve()
@@ -47,6 +49,14 @@ class Image_Handle:
 
     """将矩阵图像重新处理回图像，用于可视化训练结果"""
     def convert_tensor_to_image(in_tensor: torch.tensor):
-        in_tensor = in_tensor.cpu()
-        image_output = Image.fromarray((in_tensor.numpy() * 255).astype("uint8"))
+        ## 判空
+        if in_tensor == None:
+            Debug_System.debug_log("图像处理", "当前转换图像为空")
+            return
+            
+        ## 设备类型
+        image_device: torch.device = in_tensor.device
+
+        ## 转化图像
+        image_output = Image.fromarray((in_tensor.numpy() if image_device.type=="cpu" else in_tensor.cpu().numpy() * 255).astype("uint8"))
         image_output.save("feature_out.png")
