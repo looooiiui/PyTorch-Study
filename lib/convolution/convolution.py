@@ -19,12 +19,13 @@ class Convolution:
             kernel: torch.tensor = DefaultConst.DEFAULT_KERNEL_SOBEL_X
         ) -> torch.tensor:
         """第一层卷积计算，初始化卷积模拟"""
-        ## 补充边缘(Padding)
+        ## 补充边缘(Padding)[获得核大小]
         ker_height, ker_width = kernel.shape
         pad_top = ker_height // 2
         pad_bottom = ker_height // 2
-        pad_left  = ker_height // 2
-        pad_right = ker_height // 2
+        pad_left  = ker_width // 2
+        pad_right = ker_width // 2
+
 
         ## padding 补充边缘
         picture_mask = torch.nn.functional.pad(
@@ -37,11 +38,11 @@ class Convolution:
         ## 使用默认 Kernerl核做运算,获得窗口集合
         matrix_windows_set: torch.tensor = picture_mask.unfold(
             dimension=0, 
-            size=DEFAULT_SPRITE_SIZE, 
+            size=ker_height, 
             step=1
             ).unfold(
                 dimension=1, 
-                size=DEFAULT_SPRITE_SIZE, 
+                size=ker_width, 
                 step=1
                 )
         ## 展平矩阵计算第一层卷积
@@ -81,7 +82,7 @@ class Convolution:
             kernel: torch.tensor = DefaultConst.DEFAULT_KERNEL_SOBEL_X
         ) -> torch.tensor:
         """第一层卷积计算，归一化处理(正向留存)带Padding"""
-        result_image: torch.tensor = Convolution.get_convolution_layer_one(picture_mask)
+        result_image: torch.tensor = Convolution.get_convolution_layer_one(picture_mask, kernel)
         normalization_matrix: torch.tensor = Use_Math.normalize_matrix_by_image(result_image)
 
         ## 返回归一处理后的矩阵

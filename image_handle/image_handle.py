@@ -60,3 +60,4 @@ class Image_Handle:
         ## 转化图像
         image_output = Image.fromarray((in_tensor.numpy() if image_device.type=="cpu" else in_tensor.cpu().numpy() * 255).astype("uint8"))
         image_output.save("feature_out.png")
+        Debug_System.debug_log("图像处理器", "转化矩阵到图像完成")

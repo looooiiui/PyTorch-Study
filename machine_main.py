@@ -9,8 +9,9 @@ import PIL
 from image_handle.image_handle      import Image_Handle
 from image_handle.image_handle      import Image_Kind
 from lib.convolution.convolution    import Convolution
+from lib.DefaultConst.DefaultConst  import DefaultConst
 from lib.TestNetwork.TestNetwork    import TestNetwork
-from lib.GraphNetwork.GraphNetwork  import Graph_Network
+from lib.Trainer.Trainer            import Trainer
 from debug_system.debug_system      import Debug_System
 
 
@@ -23,8 +24,9 @@ if __name__ == "__main__":
     train_image: torch.tensor = Image_Handle.load_training_gray_image("train_image.png", device, Image_Kind.Gray)
 
     ## 测试区
-    result_feature: torch.tensor = Convolution.get_cnn_layer_minus(train_image)
-    ## 获得 GNN 处理
-    result_feature = Graph_Network.get_patch_gnn_matrix(result_feature)
-    ## Image_Handle.convert_tensor_to_image(result_feature)
+    train_feature: torch.tensor = Convolution.get_cnn_layer_minus(train_image)
+    ## 获得 Trainer 处理
+    train_feature = Trainer.train_original(train_image)
+    result_feature = Convolution.get_convolution_layer_one_normalization(train_image, train_feature)
+    Image_Handle.convert_tensor_to_image(result_feature)
     Debug_System.debug_log("主控", "结束程序")
