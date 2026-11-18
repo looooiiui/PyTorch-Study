@@ -28,6 +28,13 @@ class DefaultConst():
         [-2, 0, 2],
         [-1, 0, 1]]
     ).float().cuda()
+    ## Kernel 核(sobel_x): 默认值模拟值 4x4 打分核
+    DEFAULT_KERNEL_SOBEL_X_4x4: torch.tensor = torch.tensor(
+        [[-1, 0, 0, 1],
+        [-2, 0, 0, 2],
+        [-2, 0, 0, 1],
+        [-1, 0, 0, 1]]
+    ).float().cuda()
     ## Kernel 核(sobel_y): 默认值模拟值
     DEFAULT_KERNEL_SOBEL_Y: torch.tensor = torch.tensor(
         [[-1, -2, -1],

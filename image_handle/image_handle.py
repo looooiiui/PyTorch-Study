@@ -34,7 +34,7 @@ class Image_Handle:
     """返回读取文件矩阵"""
     def load_training_gray_image(file_name: str, device: torch.device, kind: Image_Kind) -> torch.tensor:
         image: Image
-        ## 感觉类型先判断转化类型
+        ## 根据类型先判断转化类型
         if kind == Image_Kind.RGBNormal:
             image = Image.open(os.path.join(DEFAULT_PICTURE_PATH, file_name))
         elif kind == Image_Kind.Gray:
