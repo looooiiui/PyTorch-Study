@@ -13,13 +13,15 @@ class Convolution:
     def __init__(self):
         pass
     
-    ## 第一层原始卷积
+    ## 第一层原始卷积(Kernel核与图像矩阵卷积)
     def get_convolution_layer_one(
+            ## 输入图像
             picture_mask: torch.tensor, 
+            ## 输入卷积核
             kernel: torch.tensor = DefaultConst.DEFAULT_KERNEL_SOBEL_X
         ) -> torch.tensor:
         """第一层卷积计算，初始化卷积模拟"""
-        ## 补充边缘(Padding)[获得核大小]
+        ## 补充边缘(Padding)按照核的大小补充，防止特征输出缩小
         ker_height, ker_width = kernel.shape
         pad_top = ker_height // 2
         pad_bottom = ker_height // 2
@@ -27,7 +29,7 @@ class Convolution:
         pad_right = ker_width // 2
 
 
-        ## padding 补充边缘
+        ## padding 补充边缘(这里就是对周围一圈都补上面算出的数字，得到补充后的矩阵)
         picture_mask = torch.nn.functional.pad(
             picture_mask,
             (pad_left, pad_right, pad_top, pad_bottom),
@@ -35,7 +37,8 @@ class Convolution:
             value=0.0
         )
 
-        ## 使用默认 Kernerl核做运算,获得窗口集合
+        ## 对补充后的图像做滑动窗口Kernel卷积计算
+        ## unfold 函数用于将输入张量沿指定维度展开为滑动窗口的形式，这样可以方便地进行卷积操作。
         matrix_windows_set: torch.tensor = picture_mask.unfold(
             dimension=0, 
             size=ker_height, 
@@ -45,10 +48,11 @@ class Convolution:
                 size=ker_width, 
                 step=1
                 )
-        ## 展平矩阵计算第一层卷积
+        ## 展平最后两维矩阵,用于矩阵乘法计算卷积
         matrix_windows_dimension_one: torch.tensor = matrix_windows_set.flatten(-2, -1)
+        ## 展平Kernel核，用于矩阵乘法计算卷积
         matrix_kernel_dimension_one: torch.tensor = kernel.flatten()
-        ## 需要图像展平矩阵先乘，否则kernel展平矩阵无法乘到图像展平矩阵
+        ## 由于滑动窗口是更高维度的矩阵，含有很多与kernel相同大小的矩阵，需要图像展平矩阵先乘，否则kernel展平矩阵无法乘到图像展平矩阵
         convolution_result: torch.tensor = matrix_windows_dimension_one @ matrix_kernel_dimension_one
         return convolution_result
 
@@ -136,7 +140,9 @@ class Convolution:
 
     """卷积计算，多通道单图片带权重计算"""
     def get_convolution_multi_channel_grey(
+            ## 输入的原图像(这里原本是多通道的图像输入，当然这里直接用一个图输入了，单通道)
             image: torch.tensor,
+            ## 4个通道各自的核，当然可以随便选，选哪个都行
             kernels: torch.tensor = torch.stack(
                 [DefaultConst.DEFAULT_KERNEL_SOBEL_X,
                  DefaultConst.DEFAULT_KERNEL_SOBEL_Y,
@@ -144,7 +150,7 @@ class Convolution:
                  DefaultConst.DEFAULT_KERNEL_ALL
                  ]
             ),
-            ## 权重
+            ## 权重(也是直接写好的，当然可以随便选，选哪个都行)
             weights: torch.tensor = torch.tensor(
                 [0.3, 0.7, 1.0, 1.0]
             ).float().cuda()
@@ -154,6 +160,7 @@ class Convolution:
         @param image: 输入图像矩阵
         @param kernels: 对应类型的kernel核
         @param weight: 通道对应权重
+        当然这里输出的就是单通道，所有通道融合到同一个位置，出灰度图
         """
         ## 获得输入通道以及输出通道等基本信息
         img_height, img_width, channel_in = image.shape
@@ -163,7 +170,7 @@ class Convolution:
         assert ker_cha_in == channel_in, "Kernel单核输入通道数量与图像输入通道(信号路数)不一致"
         assert ker_height == ker_width, "Kernel单核高度和宽度不一致"
         assert weight_channel == channel_in, "权重通道数量与图像输入通道不一致"
-        ## 单通道结果函数
+        ## 单通道结果函数(也就是全部核融合到同一个像素点)
         result_image = torch.zeros(img_height, img_width).float().cuda()
         
         ## 拆分每一个通道，然后单独处理kernel核
@@ -176,11 +183,11 @@ class Convolution:
                 single_channel_image,
                 kernel=kernels[channel]
             )
-            ## 替换算出的通道
+            ## 替换算出的通道(直接按照权重加到对应的像素点上)
             single_convolution_result = single_convolution_result
             result_image[:, :] += weights[channel] * single_convolution_result
 
-        ## 结果再次归一化处理
+        ## 结果再次归一化处理(这个就是上文数学库的那个归一化函数，这里直接写了)
         result_min = result_image.min()
         result_max = result_image.max()
         result_image = (result_image - result_min) / (result_max - result_min)

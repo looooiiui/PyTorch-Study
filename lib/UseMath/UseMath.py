@@ -54,7 +54,7 @@ class Use_Math():
         matrix = Use_Math.matrix_by_z(origin_matrix)
         ## 归一处理
         normalization_matrix = Use_Math.normalize_matrix_by_image(matrix).cuda()
-
+        
         return normalization_matrix
 
     ## 手动矩阵梯度(loss与matrix)[未验证]
@@ -85,10 +85,10 @@ class Use_Math():
         
     ## 线性 Linear 处理(需要传入图像)(随机生成新的W)
     @staticmethod
-    def linear(in_mask: torch.tensor, in_dim: int, out_dim: int) -> tuple:
+    def linear(front: torch.tensor, in_dim: int, out_dim: int) -> tuple:
         """ 线性 linear 生成 W + D， 返回元组"""
         ## 获得节点数量
-        mask_length = in_mask.shape[0]
+        mask_length = front.shape[0]
         ## 构建 W 特征矩阵(随机矩阵)
         feature_matrix: torch.tensor = torch.randn(
             in_dim, 
@@ -100,7 +100,7 @@ class Use_Math():
         offset: torch.tensor = torch.zeros(out_dim, device="cuda:0")
 
         ## y 特征值
-        feature: torch.tensor = in_mask @ feature_matrix + offset
+        feature: torch.tensor = front @ feature_matrix + offset
         ## 返回随机生成的 W + D 和 y
         return (feature, feature_matrix, offset)
         
@@ -151,7 +151,7 @@ class Use_Math():
     ## 线性第一层随机
     @staticmethod
     def linear_self_score(
-        feature: torch.tensor,
+        front: torch.tensor,
         in_dim: int, out_dim: int,
         offset: torch.tensor = torch.tensor([0]).float().cuda()
         ) -> tuple:
@@ -163,7 +163,7 @@ class Use_Math():
             1, 
             requires_grad=True
             ).float().cuda()
-        score_result =  feature @ randn_kernel + offset
+        score_result =  front @ randn_kernel + offset
         ## 返回第一层打分结果
         return (score_result, randn_kernel, score_result)
 

@@ -1,0 +1,3714 @@
+[
+ {
+  "index": 0,
+  "file": "images/0000_Y-Y-Y-Y.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Sobel-Y",
+   "Sobel-Y",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "Y",
+   "Y",
+   "Y",
+   "Y"
+  ],
+  "weights": [
+   0.9144,
+   0.0035,
+   0.0352,
+   0.0469
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9982,
+  "out_std": 0.0441,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 1,
+  "file": "images/0001_Y-X-X-Y.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Sobel-X",
+   "Sobel-X",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "Y",
+   "X",
+   "X",
+   "Y"
+  ],
+  "weights": [
+   0.2524,
+   0.5367,
+   0.0056,
+   0.2053
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9996,
+  "out_std": 0.0416,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 2,
+  "file": "images/0002_G-S-X-L4.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Sharpen",
+   "Sobel-X",
+   "Laplacian-4"
+  ],
+  "kernel_short": [
+   "G",
+   "S",
+   "X",
+   "L4"
+  ],
+  "weights": [
+   0.0301,
+   0.9545,
+   0.0001,
+   0.0153
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0477,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 3,
+  "file": "images/0003_A-G-G-G.jpg",
+  "kernels": [
+   "All-ones",
+   "Gaussian-3x3",
+   "Gaussian-3x3",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "A",
+   "G",
+   "G",
+   "G"
+  ],
+  "weights": [
+   0.5574,
+   0.1032,
+   0.1183,
+   0.2211
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9465,
+  "out_std": 0.1772,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 4,
+  "file": "images/0004_L4-G-G-A.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Gaussian-3x3",
+   "Gaussian-3x3",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "L4",
+   "G",
+   "G",
+   "A"
+  ],
+  "weights": [
+   0.2221,
+   0.2541,
+   0.1545,
+   0.3692
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9471,
+  "out_std": 0.119,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 5,
+  "file": "images/0005_L4-L8-L8-G.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Laplacian-8",
+   "Laplacian-8",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "L4",
+   "L8",
+   "L8",
+   "G"
+  ],
+  "weights": [
+   0.3234,
+   0.1852,
+   0.3652,
+   0.1262
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9997,
+  "out_std": 0.0324,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 6,
+  "file": "images/0006_G-X-G-L4.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Sobel-X",
+   "Gaussian-3x3",
+   "Laplacian-4"
+  ],
+  "kernel_short": [
+   "G",
+   "X",
+   "G",
+   "L4"
+  ],
+  "weights": [
+   0.1678,
+   0.1994,
+   0.4053,
+   0.2275
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9532,
+  "out_std": 0.1903,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 7,
+  "file": "images/0007_L8-X-S-S.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Sobel-X",
+   "Sharpen",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "L8",
+   "X",
+   "S",
+   "S"
+  ],
+  "weights": [
+   0.0679,
+   0.5228,
+   0.4002,
+   0.0092
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9998,
+  "out_std": 0.0393,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 8,
+  "file": "images/0008_L4-A-Y-L8.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "All-ones",
+   "Sobel-Y",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "L4",
+   "A",
+   "Y",
+   "L8"
+  ],
+  "weights": [
+   0.8453,
+   0.0563,
+   0.0773,
+   0.0211
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0322,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 9,
+  "file": "images/0009_L8-G-L4-Y.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Gaussian-3x3",
+   "Laplacian-4",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "L8",
+   "G",
+   "L4",
+   "Y"
+  ],
+  "weights": [
+   0.3248,
+   0.161,
+   0.1774,
+   0.3368
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9992,
+  "out_std": 0.0827,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 10,
+  "file": "images/0010_L8-X-Y-G.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Sobel-X",
+   "Sobel-Y",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "L8",
+   "X",
+   "Y",
+   "G"
+  ],
+  "weights": [
+   0.6992,
+   0.0048,
+   0.2328,
+   0.0632
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9998,
+  "out_std": 0.0346,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 11,
+  "file": "images/0011_S-L4-S-S.jpg",
+  "kernels": [
+   "Sharpen",
+   "Laplacian-4",
+   "Sharpen",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "S",
+   "L4",
+   "S",
+   "S"
+  ],
+  "weights": [
+   0.0496,
+   0.1204,
+   0.0987,
+   0.7313
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9947,
+  "out_std": 0.0223,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 12,
+  "file": "images/0012_A-Y-Y-G.jpg",
+  "kernels": [
+   "All-ones",
+   "Sobel-Y",
+   "Sobel-Y",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "A",
+   "Y",
+   "Y",
+   "G"
+  ],
+  "weights": [
+   0.0166,
+   0.9817,
+   0.0,
+   0.0017
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9981,
+  "out_std": 0.0468,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 13,
+  "file": "images/0013_S-L4-S-L8.jpg",
+  "kernels": [
+   "Sharpen",
+   "Laplacian-4",
+   "Sharpen",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "S",
+   "L4",
+   "S",
+   "L8"
+  ],
+  "weights": [
+   0.1593,
+   0.7493,
+   0.0494,
+   0.042
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 1.0,
+  "out_std": 0.0301,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 14,
+  "file": "images/0014_A-Y-A-G.jpg",
+  "kernels": [
+   "All-ones",
+   "Sobel-Y",
+   "All-ones",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "A",
+   "Y",
+   "A",
+   "G"
+  ],
+  "weights": [
+   0.3681,
+   0.2115,
+   0.1789,
+   0.2415
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9518,
+  "out_std": 0.151,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 15,
+  "file": "images/0015_Y-G-L4-L8.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Gaussian-3x3",
+   "Laplacian-4",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "Y",
+   "G",
+   "L4",
+   "L8"
+  ],
+  "weights": [
+   0.2527,
+   0.5663,
+   0.1515,
+   0.0294
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9998,
+  "out_std": 0.1704,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 16,
+  "file": "images/0016_Y-L4-X-G.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Laplacian-4",
+   "Sobel-X",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "Y",
+   "L4",
+   "X",
+   "G"
+  ],
+  "weights": [
+   0.9926,
+   0.0011,
+   0.0008,
+   0.0055
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9981,
+  "out_std": 0.0443,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 17,
+  "file": "images/0017_G-A-A-S.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "All-ones",
+   "All-ones",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "G",
+   "A",
+   "A",
+   "S"
+  ],
+  "weights": [
+   0.3679,
+   0.174,
+   0.2,
+   0.2581
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.6124,
+  "out_std": 0.2247,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 18,
+  "file": "images/0018_G-L4-G-Y.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Laplacian-4",
+   "Gaussian-3x3",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "G",
+   "L4",
+   "G",
+   "Y"
+  ],
+  "weights": [
+   0.0073,
+   0.227,
+   0.7313,
+   0.0345
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.6565,
+  "out_std": 0.2163,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 19,
+  "file": "images/0019_X-L4-S-L8.jpg",
+  "kernels": [
+   "Sobel-X",
+   "Laplacian-4",
+   "Sharpen",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "X",
+   "L4",
+   "S",
+   "L8"
+  ],
+  "weights": [
+   0.3367,
+   0.364,
+   0.1355,
+   0.1638
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0356,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 20,
+  "file": "images/0020_X-L8-Y-L4.jpg",
+  "kernels": [
+   "Sobel-X",
+   "Laplacian-8",
+   "Sobel-Y",
+   "Laplacian-4"
+  ],
+  "kernel_short": [
+   "X",
+   "L8",
+   "Y",
+   "L4"
+  ],
+  "weights": [
+   0.4604,
+   0.3199,
+   0.109,
+   0.1107
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9998,
+  "out_std": 0.0361,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 21,
+  "file": "images/0021_G-L8-Y-S.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Laplacian-8",
+   "Sobel-Y",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "G",
+   "L8",
+   "Y",
+   "S"
+  ],
+  "weights": [
+   0.5278,
+   0.2406,
+   0.0515,
+   0.1801
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9217,
+  "out_std": 0.1875,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 22,
+  "file": "images/0022_L8-Y-L4-X.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Sobel-Y",
+   "Laplacian-4",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "L8",
+   "Y",
+   "L4",
+   "X"
+  ],
+  "weights": [
+   0.0004,
+   0.1143,
+   0.7109,
+   0.1744
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 1.0,
+  "out_std": 0.0276,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 23,
+  "file": "images/0023_G-Y-X-L8.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Sobel-Y",
+   "Sobel-X",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "G",
+   "Y",
+   "X",
+   "L8"
+  ],
+  "weights": [
+   0.2701,
+   0.0091,
+   0.3434,
+   0.3774
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9998,
+  "out_std": 0.1108,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 24,
+  "file": "images/0024_S-Y-L8-S.jpg",
+  "kernels": [
+   "Sharpen",
+   "Sobel-Y",
+   "Laplacian-8",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "S",
+   "Y",
+   "L8",
+   "S"
+  ],
+  "weights": [
+   0.597,
+   0.2196,
+   0.0106,
+   0.1728
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 1.0,
+  "out_std": 0.0393,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 25,
+  "file": "images/0025_S-G-X-A.jpg",
+  "kernels": [
+   "Sharpen",
+   "Gaussian-3x3",
+   "Sobel-X",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "S",
+   "G",
+   "X",
+   "A"
+  ],
+  "weights": [
+   0.0656,
+   0.432,
+   0.1859,
+   0.3165
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9714,
+  "out_std": 0.1237,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 26,
+  "file": "images/0026_S-L4-S-L8.jpg",
+  "kernels": [
+   "Sharpen",
+   "Laplacian-4",
+   "Sharpen",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "S",
+   "L4",
+   "S",
+   "L8"
+  ],
+  "weights": [
+   0.1476,
+   0.522,
+   0.2685,
+   0.0619
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 1.0,
+  "out_std": 0.0327,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 27,
+  "file": "images/0027_L8-L4-S-Y.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Laplacian-4",
+   "Sharpen",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "L8",
+   "L4",
+   "S",
+   "Y"
+  ],
+  "weights": [
+   0.0872,
+   0.2248,
+   0.3702,
+   0.3179
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0366,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 28,
+  "file": "images/0028_L4-X-G-L8.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Sobel-X",
+   "Gaussian-3x3",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "L4",
+   "X",
+   "G",
+   "L8"
+  ],
+  "weights": [
+   0.3636,
+   0.3488,
+   0.195,
+   0.0926
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9997,
+  "out_std": 0.0822,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 29,
+  "file": "images/0029_X-L8-A-S.jpg",
+  "kernels": [
+   "Sobel-X",
+   "Laplacian-8",
+   "All-ones",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "X",
+   "L8",
+   "A",
+   "S"
+  ],
+  "weights": [
+   0.368,
+   0.23,
+   0.1633,
+   0.2388
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9994,
+  "out_std": 0.0783,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 30,
+  "file": "images/0030_G-L8-G-G.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Laplacian-8",
+   "Gaussian-3x3",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "G",
+   "L8",
+   "G",
+   "G"
+  ],
+  "weights": [
+   0.045,
+   0.2088,
+   0.1586,
+   0.5876
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9348,
+  "out_std": 0.0619,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 31,
+  "file": "images/0031_X-L8-Y-L8.jpg",
+  "kernels": [
+   "Sobel-X",
+   "Laplacian-8",
+   "Sobel-Y",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "X",
+   "L8",
+   "Y",
+   "L8"
+  ],
+  "weights": [
+   0.0552,
+   0.0045,
+   0.9137,
+   0.0266
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9982,
+  "out_std": 0.0446,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 32,
+  "file": "images/0032_Y-A-L8-S.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "All-ones",
+   "Laplacian-8",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "Y",
+   "A",
+   "L8",
+   "S"
+  ],
+  "weights": [
+   0.381,
+   0.5006,
+   0.0913,
+   0.0272
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.1405,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 33,
+  "file": "images/0033_A-Y-G-A.jpg",
+  "kernels": [
+   "All-ones",
+   "Sobel-Y",
+   "Gaussian-3x3",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "A",
+   "Y",
+   "G",
+   "A"
+  ],
+  "weights": [
+   0.3443,
+   0.2204,
+   0.3026,
+   0.1328
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9515,
+  "out_std": 0.182,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 34,
+  "file": "images/0034_A-Y-L4-L4.jpg",
+  "kernels": [
+   "All-ones",
+   "Sobel-Y",
+   "Laplacian-4",
+   "Laplacian-4"
+  ],
+  "kernel_short": [
+   "A",
+   "Y",
+   "L4",
+   "L4"
+  ],
+  "weights": [
+   0.0005,
+   0.2368,
+   0.7625,
+   0.0001
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 1.0,
+  "out_std": 0.0271,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 35,
+  "file": "images/0035_L4-X-G-L4.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Sobel-X",
+   "Gaussian-3x3",
+   "Laplacian-4"
+  ],
+  "kernel_short": [
+   "L4",
+   "X",
+   "G",
+   "L4"
+  ],
+  "weights": [
+   0.0793,
+   0.2467,
+   0.3118,
+   0.3621
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9997,
+  "out_std": 0.1424,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 36,
+  "file": "images/0036_L4-L4-L8-Y.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Laplacian-4",
+   "Laplacian-8",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "L4",
+   "L4",
+   "L8",
+   "Y"
+  ],
+  "weights": [
+   0.5436,
+   0.0708,
+   0.3,
+   0.0856
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0293,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 37,
+  "file": "images/0037_A-S-L4-L8.jpg",
+  "kernels": [
+   "All-ones",
+   "Sharpen",
+   "Laplacian-4",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "A",
+   "S",
+   "L4",
+   "L8"
+  ],
+  "weights": [
+   0.8624,
+   0.0034,
+   0.0275,
+   0.1067
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.6385,
+  "out_std": 0.2263,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 38,
+  "file": "images/0038_A-X-A-Y.jpg",
+  "kernels": [
+   "All-ones",
+   "Sobel-X",
+   "All-ones",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "A",
+   "X",
+   "A",
+   "Y"
+  ],
+  "weights": [
+   0.2195,
+   0.2219,
+   0.3419,
+   0.2166
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9508,
+  "out_std": 0.19,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 39,
+  "file": "images/0039_L8-X-A-A.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Sobel-X",
+   "All-ones",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "L8",
+   "X",
+   "A",
+   "A"
+  ],
+  "weights": [
+   0.3653,
+   0.1659,
+   0.3411,
+   0.1277
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.1306,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 40,
+  "file": "images/0040_G-L4-L4-A.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Laplacian-4",
+   "Laplacian-4",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "G",
+   "L4",
+   "L4",
+   "A"
+  ],
+  "weights": [
+   0.2981,
+   0.1678,
+   0.3002,
+   0.2339
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9998,
+  "out_std": 0.115,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 41,
+  "file": "images/0041_G-L8-G-L4.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Laplacian-8",
+   "Gaussian-3x3",
+   "Laplacian-4"
+  ],
+  "kernel_short": [
+   "G",
+   "L8",
+   "G",
+   "L4"
+  ],
+  "weights": [
+   0.086,
+   0.2117,
+   0.461,
+   0.2413
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.7757,
+  "out_std": 0.2105,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 42,
+  "file": "images/0042_L8-A-G-G.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "All-ones",
+   "Gaussian-3x3",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "L8",
+   "A",
+   "G",
+   "G"
+  ],
+  "weights": [
+   0.0669,
+   0.4842,
+   0.2125,
+   0.2364
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9486,
+  "out_std": 0.1709,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 43,
+  "file": "images/0043_L8-L8-A-L8.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Laplacian-8",
+   "All-ones",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "L8",
+   "L8",
+   "A",
+   "L8"
+  ],
+  "weights": [
+   0.1235,
+   0.2152,
+   0.1848,
+   0.4766
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0773,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 44,
+  "file": "images/0044_G-Y-X-X.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Sobel-Y",
+   "Sobel-X",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "G",
+   "Y",
+   "X",
+   "X"
+  ],
+  "weights": [
+   0.0692,
+   0.1821,
+   0.0009,
+   0.7478
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9992,
+  "out_std": 0.026,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 45,
+  "file": "images/0045_G-X-L4-L8.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Sobel-X",
+   "Laplacian-4",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "G",
+   "X",
+   "L4",
+   "L8"
+  ],
+  "weights": [
+   0.1533,
+   0.3648,
+   0.3244,
+   0.1576
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9997,
+  "out_std": 0.0706,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 46,
+  "file": "images/0046_S-L4-G-X.jpg",
+  "kernels": [
+   "Sharpen",
+   "Laplacian-4",
+   "Gaussian-3x3",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "S",
+   "L4",
+   "G",
+   "X"
+  ],
+  "weights": [
+   0.3083,
+   0.2001,
+   0.0474,
+   0.4442
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9996,
+  "out_std": 0.0454,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 47,
+  "file": "images/0047_Y-A-G-L8.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "All-ones",
+   "Gaussian-3x3",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "Y",
+   "A",
+   "G",
+   "L8"
+  ],
+  "weights": [
+   0.4727,
+   0.2146,
+   0.0662,
+   0.2465
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9997,
+  "out_std": 0.0951,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 48,
+  "file": "images/0048_X-X-X-G.jpg",
+  "kernels": [
+   "Sobel-X",
+   "Sobel-X",
+   "Sobel-X",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "X",
+   "X",
+   "X",
+   "G"
+  ],
+  "weights": [
+   0.3159,
+   0.3861,
+   0.1983,
+   0.0996
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9989,
+  "out_std": 0.0417,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 49,
+  "file": "images/0049_L4-L8-G-L8.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Laplacian-8",
+   "Gaussian-3x3",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "L4",
+   "L8",
+   "G",
+   "L8"
+  ],
+  "weights": [
+   0.0947,
+   0.4341,
+   0.4332,
+   0.038
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9997,
+  "out_std": 0.1607,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 50,
+  "file": "images/0050_L8-G-G-Y.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Gaussian-3x3",
+   "Gaussian-3x3",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "L8",
+   "G",
+   "G",
+   "Y"
+  ],
+  "weights": [
+   0.2094,
+   0.2904,
+   0.2612,
+   0.239
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9527,
+  "out_std": 0.1959,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 51,
+  "file": "images/0051_L4-A-Y-L4.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "All-ones",
+   "Sobel-Y",
+   "Laplacian-4"
+  ],
+  "kernel_short": [
+   "L4",
+   "A",
+   "Y",
+   "L4"
+  ],
+  "weights": [
+   0.2084,
+   0.2175,
+   0.374,
+   0.2001
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9992,
+  "out_std": 0.0993,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 52,
+  "file": "images/0052_L4-L4-L4-S.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Laplacian-4",
+   "Laplacian-4",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "L4",
+   "L4",
+   "L4",
+   "S"
+  ],
+  "weights": [
+   0.3454,
+   0.638,
+   0.0166,
+   0.0001
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 1.0,
+  "out_std": 0.0275,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 53,
+  "file": "images/0053_A-X-L4-A.jpg",
+  "kernels": [
+   "All-ones",
+   "Sobel-X",
+   "Laplacian-4",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "A",
+   "X",
+   "L4",
+   "A"
+  ],
+  "weights": [
+   0.2417,
+   0.0857,
+   0.4072,
+   0.2655
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0952,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 54,
+  "file": "images/0054_Y-A-Y-X.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "All-ones",
+   "Sobel-Y",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "Y",
+   "A",
+   "Y",
+   "X"
+  ],
+  "weights": [
+   0.0988,
+   0.2187,
+   0.3599,
+   0.3226
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9991,
+  "out_std": 0.095,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 55,
+  "file": "images/0055_A-L8-A-S.jpg",
+  "kernels": [
+   "All-ones",
+   "Laplacian-8",
+   "All-ones",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "A",
+   "L8",
+   "A",
+   "S"
+  ],
+  "weights": [
+   0.2709,
+   0.1018,
+   0.1684,
+   0.4588
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.7455,
+  "out_std": 0.194,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 56,
+  "file": "images/0056_X-Y-L4-A.jpg",
+  "kernels": [
+   "Sobel-X",
+   "Sobel-Y",
+   "Laplacian-4",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "X",
+   "Y",
+   "L4",
+   "A"
+  ],
+  "weights": [
+   0.3772,
+   0.5046,
+   0.0605,
+   0.0578
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9998,
+  "out_std": 0.0405,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 57,
+  "file": "images/0057_G-G-S-G.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Gaussian-3x3",
+   "Sharpen",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "G",
+   "G",
+   "S",
+   "G"
+  ],
+  "weights": [
+   0.1934,
+   0.354,
+   0.1787,
+   0.274
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9433,
+  "out_std": 0.1545,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 58,
+  "file": "images/0058_Y-G-S-A.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Gaussian-3x3",
+   "Sharpen",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "Y",
+   "G",
+   "S",
+   "A"
+  ],
+  "weights": [
+   0.3956,
+   0.1076,
+   0.3293,
+   0.1675
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9995,
+  "out_std": 0.0643,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 59,
+  "file": "images/0059_L4-X-G-X.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Sobel-X",
+   "Gaussian-3x3",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "L4",
+   "X",
+   "G",
+   "X"
+  ],
+  "weights": [
+   0.5388,
+   0.1259,
+   0.3353,
+   0.0
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9998,
+  "out_std": 0.1264,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 60,
+  "file": "images/0060_X-X-Y-L4.jpg",
+  "kernels": [
+   "Sobel-X",
+   "Sobel-X",
+   "Sobel-Y",
+   "Laplacian-4"
+  ],
+  "kernel_short": [
+   "X",
+   "X",
+   "Y",
+   "L4"
+  ],
+  "weights": [
+   0.4413,
+   0.0361,
+   0.5225,
+   0.0001
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9998,
+  "out_std": 0.0392,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 61,
+  "file": "images/0061_Y-L4-G-Y.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Laplacian-4",
+   "Gaussian-3x3",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "Y",
+   "L4",
+   "G",
+   "Y"
+  ],
+  "weights": [
+   0.6981,
+   0.1972,
+   0.0916,
+   0.013
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9992,
+  "out_std": 0.0463,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 62,
+  "file": "images/0062_G-G-S-G.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Gaussian-3x3",
+   "Sharpen",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "G",
+   "G",
+   "S",
+   "G"
+  ],
+  "weights": [
+   0.3504,
+   0.2313,
+   0.2716,
+   0.1467
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9505,
+  "out_std": 0.1804,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 63,
+  "file": "images/0063_L8-G-X-L4.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Gaussian-3x3",
+   "Sobel-X",
+   "Laplacian-4"
+  ],
+  "kernel_short": [
+   "L8",
+   "G",
+   "X",
+   "L4"
+  ],
+  "weights": [
+   0.2514,
+   0.6727,
+   0.0027,
+   0.0731
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.7178,
+  "out_std": 0.2064,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 64,
+  "file": "images/0064_Y-A-Y-A.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "All-ones",
+   "Sobel-Y",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "Y",
+   "A",
+   "Y",
+   "A"
+  ],
+  "weights": [
+   0.5043,
+   0.0243,
+   0.0734,
+   0.398
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.999,
+  "out_std": 0.0382,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 65,
+  "file": "images/0065_L4-G-Y-G.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Gaussian-3x3",
+   "Sobel-Y",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "L4",
+   "G",
+   "Y",
+   "G"
+  ],
+  "weights": [
+   0.9634,
+   0.0,
+   0.0136,
+   0.023
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0267,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 66,
+  "file": "images/0066_G-L4-Y-S.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Laplacian-4",
+   "Sobel-Y",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "G",
+   "L4",
+   "Y",
+   "S"
+  ],
+  "weights": [
+   0.0,
+   0.881,
+   0.0,
+   0.119
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 1.0,
+  "out_std": 0.0281,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 67,
+  "file": "images/0067_Y-Y-S-Y.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Sobel-Y",
+   "Sharpen",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "Y",
+   "Y",
+   "S",
+   "Y"
+  ],
+  "weights": [
+   0.0523,
+   0.3352,
+   0.1412,
+   0.4713
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.999,
+  "out_std": 0.0313,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 68,
+  "file": "images/0068_S-G-A-L8.jpg",
+  "kernels": [
+   "Sharpen",
+   "Gaussian-3x3",
+   "All-ones",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "S",
+   "G",
+   "A",
+   "L8"
+  ],
+  "weights": [
+   0.1716,
+   0.0034,
+   0.1907,
+   0.6343
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.3024,
+  "out_std": 0.075,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 69,
+  "file": "images/0069_L4-A-X-L8.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "All-ones",
+   "Sobel-X",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "L4",
+   "A",
+   "X",
+   "L8"
+  ],
+  "weights": [
+   0.0765,
+   0.2329,
+   0.2551,
+   0.4355
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9998,
+  "out_std": 0.1011,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 70,
+  "file": "images/0070_S-A-A-A.jpg",
+  "kernels": [
+   "Sharpen",
+   "All-ones",
+   "All-ones",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "S",
+   "A",
+   "A",
+   "A"
+  ],
+  "weights": [
+   0.2025,
+   0.0659,
+   0.3021,
+   0.4295
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9462,
+  "out_std": 0.1077,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 71,
+  "file": "images/0071_A-L4-G-A.jpg",
+  "kernels": [
+   "All-ones",
+   "Laplacian-4",
+   "Gaussian-3x3",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "A",
+   "L4",
+   "G",
+   "A"
+  ],
+  "weights": [
+   0.0836,
+   0.0847,
+   0.4532,
+   0.3785
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9446,
+  "out_std": 0.1352,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 72,
+  "file": "images/0072_G-L8-L8-A.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Laplacian-8",
+   "Laplacian-8",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "G",
+   "L8",
+   "L8",
+   "A"
+  ],
+  "weights": [
+   0.4505,
+   0.465,
+   0.0732,
+   0.0113
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9997,
+  "out_std": 0.1547,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 73,
+  "file": "images/0073_G-G-A-S.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Gaussian-3x3",
+   "All-ones",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "G",
+   "G",
+   "A",
+   "S"
+  ],
+  "weights": [
+   0.1987,
+   0.4065,
+   0.2264,
+   0.1684
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.5946,
+  "out_std": 0.2261,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 74,
+  "file": "images/0074_X-L8-A-L8.jpg",
+  "kernels": [
+   "Sobel-X",
+   "Laplacian-8",
+   "All-ones",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "X",
+   "L8",
+   "A",
+   "L8"
+  ],
+  "weights": [
+   0.0836,
+   0.4333,
+   0.1104,
+   0.3727
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9994,
+  "out_std": 0.0601,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 75,
+  "file": "images/0075_L8-S-L4-Y.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Sharpen",
+   "Laplacian-4",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "L8",
+   "S",
+   "L4",
+   "Y"
+  ],
+  "weights": [
+   0.1051,
+   0.2867,
+   0.2404,
+   0.3678
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 1.0,
+  "out_std": 0.0358,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 76,
+  "file": "images/0076_X-L8-Y-G.jpg",
+  "kernels": [
+   "Sobel-X",
+   "Laplacian-8",
+   "Sobel-Y",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "X",
+   "L8",
+   "Y",
+   "G"
+  ],
+  "weights": [
+   0.0698,
+   0.3396,
+   0.5165,
+   0.0742
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9995,
+  "out_std": 0.0361,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 77,
+  "file": "images/0077_Y-S-A-A.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Sharpen",
+   "All-ones",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "Y",
+   "S",
+   "A",
+   "A"
+  ],
+  "weights": [
+   0.3694,
+   0.2278,
+   0.1891,
+   0.2137
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9998,
+  "out_std": 0.0865,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 78,
+  "file": "images/0078_A-A-S-Y.jpg",
+  "kernels": [
+   "All-ones",
+   "All-ones",
+   "Sharpen",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "A",
+   "A",
+   "S",
+   "Y"
+  ],
+  "weights": [
+   0.3774,
+   0.2701,
+   0.1594,
+   0.193
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.8003,
+  "out_std": 0.212,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 79,
+  "file": "images/0079_A-G-G-L4.jpg",
+  "kernels": [
+   "All-ones",
+   "Gaussian-3x3",
+   "Gaussian-3x3",
+   "Laplacian-4"
+  ],
+  "kernel_short": [
+   "A",
+   "G",
+   "G",
+   "L4"
+  ],
+  "weights": [
+   0.0428,
+   0.1122,
+   0.4779,
+   0.367
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.5739,
+  "out_std": 0.2293,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 80,
+  "file": "images/0080_L8-X-L8-L8.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Sobel-X",
+   "Laplacian-8",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "L8",
+   "X",
+   "L8",
+   "L8"
+  ],
+  "weights": [
+   0.0,
+   0.026,
+   0.6958,
+   0.2782
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9996,
+  "out_std": 0.0371,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 81,
+  "file": "images/0081_X-Y-S-X.jpg",
+  "kernels": [
+   "Sobel-X",
+   "Sobel-Y",
+   "Sharpen",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "X",
+   "Y",
+   "S",
+   "X"
+  ],
+  "weights": [
+   0.2146,
+   0.3534,
+   0.2204,
+   0.2116
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0369,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 82,
+  "file": "images/0082_L4-S-A-L4.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Sharpen",
+   "All-ones",
+   "Laplacian-4"
+  ],
+  "kernel_short": [
+   "L4",
+   "S",
+   "A",
+   "L4"
+  ],
+  "weights": [
+   0.104,
+   0.482,
+   0.0019,
+   0.4121
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0355,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 83,
+  "file": "images/0083_A-G-L8-A.jpg",
+  "kernels": [
+   "All-ones",
+   "Gaussian-3x3",
+   "Laplacian-8",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "A",
+   "G",
+   "L8",
+   "A"
+  ],
+  "weights": [
+   0.0172,
+   0.0999,
+   0.4522,
+   0.4308
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9985,
+  "out_std": 0.0493,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 84,
+  "file": "images/0084_L8-L8-G-Y.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Laplacian-8",
+   "Gaussian-3x3",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "L8",
+   "L8",
+   "G",
+   "Y"
+  ],
+  "weights": [
+   0.1533,
+   0.339,
+   0.1529,
+   0.3549
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9991,
+  "out_std": 0.0804,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 85,
+  "file": "images/0085_S-G-Y-S.jpg",
+  "kernels": [
+   "Sharpen",
+   "Gaussian-3x3",
+   "Sobel-Y",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "S",
+   "G",
+   "Y",
+   "S"
+  ],
+  "weights": [
+   0.1952,
+   0.069,
+   0.1989,
+   0.5369
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9981,
+  "out_std": 0.0392,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 86,
+  "file": "images/0086_S-Y-Y-A.jpg",
+  "kernels": [
+   "Sharpen",
+   "Sobel-Y",
+   "Sobel-Y",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "S",
+   "Y",
+   "Y",
+   "A"
+  ],
+  "weights": [
+   0.5127,
+   0.0149,
+   0.0,
+   0.4724
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0326,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 87,
+  "file": "images/0087_L8-S-L4-A.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Sharpen",
+   "Laplacian-4",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "L8",
+   "S",
+   "L4",
+   "A"
+  ],
+  "weights": [
+   0.5542,
+   0.1316,
+   0.1445,
+   0.1697
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9997,
+  "out_std": 0.0343,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 88,
+  "file": "images/0088_Y-Y-A-G.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Sobel-Y",
+   "All-ones",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "Y",
+   "Y",
+   "A",
+   "G"
+  ],
+  "weights": [
+   0.1841,
+   0.2255,
+   0.2227,
+   0.3677
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9997,
+  "out_std": 0.0725,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 89,
+  "file": "images/0089_Y-L4-X-Y.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Laplacian-4",
+   "Sobel-X",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "Y",
+   "L4",
+   "X",
+   "Y"
+  ],
+  "weights": [
+   0.154,
+   0.342,
+   0.1346,
+   0.3694
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9993,
+  "out_std": 0.0279,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 90,
+  "file": "images/0090_S-G-X-G.jpg",
+  "kernels": [
+   "Sharpen",
+   "Gaussian-3x3",
+   "Sobel-X",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "S",
+   "G",
+   "X",
+   "G"
+  ],
+  "weights": [
+   0.2697,
+   0.0611,
+   0.1302,
+   0.5389
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9989,
+  "out_std": 0.0372,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 91,
+  "file": "images/0091_L8-Y-A-X.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Sobel-Y",
+   "All-ones",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "L8",
+   "Y",
+   "A",
+   "X"
+  ],
+  "weights": [
+   0.0851,
+   0.3615,
+   0.2342,
+   0.3193
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9993,
+  "out_std": 0.1039,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 92,
+  "file": "images/0092_S-A-L4-L8.jpg",
+  "kernels": [
+   "Sharpen",
+   "All-ones",
+   "Laplacian-4",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "S",
+   "A",
+   "L4",
+   "L8"
+  ],
+  "weights": [
+   0.2592,
+   0.2692,
+   0.2785,
+   0.1932
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.152,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 93,
+  "file": "images/0093_Y-L8-L4-L8.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Laplacian-8",
+   "Laplacian-4",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "Y",
+   "L8",
+   "L4",
+   "L8"
+  ],
+  "weights": [
+   0.0399,
+   0.1482,
+   0.0837,
+   0.7282
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9919,
+  "out_std": 0.0256,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 94,
+  "file": "images/0094_L8-A-Y-X.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "All-ones",
+   "Sobel-Y",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "L8",
+   "A",
+   "Y",
+   "X"
+  ],
+  "weights": [
+   0.0226,
+   0.1357,
+   0.7169,
+   0.1247
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.999,
+  "out_std": 0.0555,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 95,
+  "file": "images/0095_L8-Y-Y-L4.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Sobel-Y",
+   "Sobel-Y",
+   "Laplacian-4"
+  ],
+  "kernel_short": [
+   "L8",
+   "Y",
+   "Y",
+   "L4"
+  ],
+  "weights": [
+   0.4574,
+   0.4172,
+   0.0071,
+   0.1183
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9996,
+  "out_std": 0.0355,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 96,
+  "file": "images/0096_Y-A-L8-A.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "All-ones",
+   "Laplacian-8",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "Y",
+   "A",
+   "L8",
+   "A"
+  ],
+  "weights": [
+   0.293,
+   0.1617,
+   0.3392,
+   0.206
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9996,
+  "out_std": 0.0783,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 97,
+  "file": "images/0097_G-G-L4-Y.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Gaussian-3x3",
+   "Laplacian-4",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "G",
+   "G",
+   "L4",
+   "Y"
+  ],
+  "weights": [
+   0.1553,
+   0.0874,
+   0.3226,
+   0.4347
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9993,
+  "out_std": 0.0955,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 98,
+  "file": "images/0098_L8-X-S-X.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Sobel-X",
+   "Sharpen",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "L8",
+   "X",
+   "S",
+   "X"
+  ],
+  "weights": [
+   0.1994,
+   0.1135,
+   0.6123,
+   0.0749
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.04,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 99,
+  "file": "images/0099_A-X-Y-G.jpg",
+  "kernels": [
+   "All-ones",
+   "Sobel-X",
+   "Sobel-Y",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "A",
+   "X",
+   "Y",
+   "G"
+  ],
+  "weights": [
+   0.1162,
+   0.1411,
+   0.3862,
+   0.3564
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9997,
+  "out_std": 0.0498,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 100,
+  "file": "images/0100_S-L8-A-A.jpg",
+  "kernels": [
+   "Sharpen",
+   "Laplacian-8",
+   "All-ones",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "S",
+   "L8",
+   "A",
+   "A"
+  ],
+  "weights": [
+   0.221,
+   0.1969,
+   0.2685,
+   0.3136
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9715,
+  "out_std": 0.1048,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 101,
+  "file": "images/0101_G-X-S-L8.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Sobel-X",
+   "Sharpen",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "G",
+   "X",
+   "S",
+   "L8"
+  ],
+  "weights": [
+   0.1953,
+   0.5544,
+   0.0153,
+   0.235
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9994,
+  "out_std": 0.0764,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 102,
+  "file": "images/0102_G-G-A-X.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Gaussian-3x3",
+   "All-ones",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "G",
+   "G",
+   "A",
+   "X"
+  ],
+  "weights": [
+   0.357,
+   0.232,
+   0.0957,
+   0.3153
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9489,
+  "out_std": 0.1844,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 103,
+  "file": "images/0103_S-A-S-Y.jpg",
+  "kernels": [
+   "Sharpen",
+   "All-ones",
+   "Sharpen",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "S",
+   "A",
+   "S",
+   "Y"
+  ],
+  "weights": [
+   0.5099,
+   0.0018,
+   0.0027,
+   0.4856
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9993,
+  "out_std": 0.0377,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 104,
+  "file": "images/0104_S-L8-S-A.jpg",
+  "kernels": [
+   "Sharpen",
+   "Laplacian-8",
+   "Sharpen",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "S",
+   "L8",
+   "S",
+   "A"
+  ],
+  "weights": [
+   0.4923,
+   0.0119,
+   0.0,
+   0.4958
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9998,
+  "out_std": 0.0319,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 105,
+  "file": "images/0105_Y-G-G-A.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Gaussian-3x3",
+   "Gaussian-3x3",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "Y",
+   "G",
+   "G",
+   "A"
+  ],
+  "weights": [
+   0.0978,
+   0.3738,
+   0.2429,
+   0.2856
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9508,
+  "out_std": 0.1515,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 106,
+  "file": "images/0106_L4-L4-S-G.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Laplacian-4",
+   "Sharpen",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "L4",
+   "L4",
+   "S",
+   "G"
+  ],
+  "weights": [
+   0.2618,
+   0.3051,
+   0.2028,
+   0.2303
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 1.0,
+  "out_std": 0.0305,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 107,
+  "file": "images/0107_G-X-X-X.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Sobel-X",
+   "Sobel-X",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "G",
+   "X",
+   "X",
+   "X"
+  ],
+  "weights": [
+   0.7994,
+   0.057,
+   0.0647,
+   0.0788
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.8257,
+  "out_std": 0.204,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 108,
+  "file": "images/0108_Y-Y-L8-L8.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Sobel-Y",
+   "Laplacian-8",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "Y",
+   "Y",
+   "L8",
+   "L8"
+  ],
+  "weights": [
+   0.2432,
+   0.2048,
+   0.4766,
+   0.0754
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9995,
+  "out_std": 0.0353,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 109,
+  "file": "images/0109_S-S-L4-X.jpg",
+  "kernels": [
+   "Sharpen",
+   "Sharpen",
+   "Laplacian-4",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "S",
+   "S",
+   "L4",
+   "X"
+  ],
+  "weights": [
+   0.0483,
+   0.8514,
+   0.0122,
+   0.0881
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0425,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 110,
+  "file": "images/0110_Y-Y-A-X.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Sobel-Y",
+   "All-ones",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "Y",
+   "Y",
+   "A",
+   "X"
+  ],
+  "weights": [
+   0.3621,
+   0.1067,
+   0.3521,
+   0.1791
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9998,
+  "out_std": 0.1079,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 111,
+  "file": "images/0111_X-G-Y-G.jpg",
+  "kernels": [
+   "Sobel-X",
+   "Gaussian-3x3",
+   "Sobel-Y",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "X",
+   "G",
+   "Y",
+   "G"
+  ],
+  "weights": [
+   0.036,
+   0.7798,
+   0.0003,
+   0.1839
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9487,
+  "out_std": 0.1867,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 112,
+  "file": "images/0112_Y-X-L8-L8.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Sobel-X",
+   "Laplacian-8",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "Y",
+   "X",
+   "L8",
+   "L8"
+  ],
+  "weights": [
+   0.3804,
+   0.3909,
+   0.2005,
+   0.0282
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0369,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 113,
+  "file": "images/0113_A-X-A-X.jpg",
+  "kernels": [
+   "All-ones",
+   "Sobel-X",
+   "All-ones",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "A",
+   "X",
+   "A",
+   "X"
+  ],
+  "weights": [
+   0.7189,
+   0.0142,
+   0.0871,
+   0.1798
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.888,
+  "out_std": 0.2051,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 114,
+  "file": "images/0114_Y-G-L8-A.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Gaussian-3x3",
+   "Laplacian-8",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "Y",
+   "G",
+   "L8",
+   "A"
+  ],
+  "weights": [
+   0.3947,
+   0.1238,
+   0.1257,
+   0.3558
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9997,
+  "out_std": 0.0515,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 115,
+  "file": "images/0115_L8-L8-S-L8.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Laplacian-8",
+   "Sharpen",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "L8",
+   "L8",
+   "S",
+   "L8"
+  ],
+  "weights": [
+   0.3234,
+   0.0209,
+   0.4266,
+   0.2291
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0379,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 116,
+  "file": "images/0116_S-A-Y-L8.jpg",
+  "kernels": [
+   "Sharpen",
+   "All-ones",
+   "Sobel-Y",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "S",
+   "A",
+   "Y",
+   "L8"
+  ],
+  "weights": [
+   0.0005,
+   0.9962,
+   0.0032,
+   0.0001
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.5136,
+  "out_std": 0.2299,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 117,
+  "file": "images/0117_Y-L4-L4-L8.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Laplacian-4",
+   "Laplacian-4",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "Y",
+   "L4",
+   "L4",
+   "L8"
+  ],
+  "weights": [
+   0.0767,
+   0.3457,
+   0.3799,
+   0.1977
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0301,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 118,
+  "file": "images/0118_X-L8-L8-A.jpg",
+  "kernels": [
+   "Sobel-X",
+   "Laplacian-8",
+   "Laplacian-8",
+   "All-ones"
+  ],
+  "kernel_short": [
+   "X",
+   "L8",
+   "L8",
+   "A"
+  ],
+  "weights": [
+   0.4334,
+   0.2175,
+   0.1241,
+   0.2251
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9995,
+  "out_std": 0.0389,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 119,
+  "file": "images/0119_S-G-L4-G.jpg",
+  "kernels": [
+   "Sharpen",
+   "Gaussian-3x3",
+   "Laplacian-4",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "S",
+   "G",
+   "L4",
+   "G"
+  ],
+  "weights": [
+   0.6388,
+   0.0853,
+   0.1474,
+   0.1285
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0605,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 120,
+  "file": "images/0120_Y-S-Y-G.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Sharpen",
+   "Sobel-Y",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "Y",
+   "S",
+   "Y",
+   "G"
+  ],
+  "weights": [
+   0.1874,
+   0.4463,
+   0.0234,
+   0.3428
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 1.0,
+  "out_std": 0.035,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 121,
+  "file": "images/0121_S-G-A-X.jpg",
+  "kernels": [
+   "Sharpen",
+   "Gaussian-3x3",
+   "All-ones",
+   "Sobel-X"
+  ],
+  "kernel_short": [
+   "S",
+   "G",
+   "A",
+   "X"
+  ],
+  "weights": [
+   0.2157,
+   0.2113,
+   0.1748,
+   0.3983
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9492,
+  "out_std": 0.1512,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 122,
+  "file": "images/0122_L8-L4-Y-S.jpg",
+  "kernels": [
+   "Laplacian-8",
+   "Laplacian-4",
+   "Sobel-Y",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "L8",
+   "L4",
+   "Y",
+   "S"
+  ],
+  "weights": [
+   0.1326,
+   0.5583,
+   0.2552,
+   0.0539
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9998,
+  "out_std": 0.0321,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 123,
+  "file": "images/0123_L4-L4-X-L8.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Laplacian-4",
+   "Sobel-X",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "L4",
+   "L4",
+   "X",
+   "L8"
+  ],
+  "weights": [
+   0.0033,
+   0.4759,
+   0.0953,
+   0.4254
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0272,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 124,
+  "file": "images/0124_A-A-X-Y.jpg",
+  "kernels": [
+   "All-ones",
+   "All-ones",
+   "Sobel-X",
+   "Sobel-Y"
+  ],
+  "kernel_short": [
+   "A",
+   "A",
+   "X",
+   "Y"
+  ],
+  "weights": [
+   0.2785,
+   0.1015,
+   0.3081,
+   0.3118
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.9992,
+  "out_std": 0.1438,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 125,
+  "file": "images/0125_L4-X-X-S.jpg",
+  "kernels": [
+   "Laplacian-4",
+   "Sobel-X",
+   "Sobel-X",
+   "Sharpen"
+  ],
+  "kernel_short": [
+   "L4",
+   "X",
+   "X",
+   "S"
+  ],
+  "weights": [
+   0.35,
+   0.0,
+   0.3129,
+   0.3371
+  ],
+  "dirichlet_alpha": 0.3,
+  "mid_fraction": 0.9999,
+  "out_std": 0.0275,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 126,
+  "file": "images/0126_Y-L4-S-G.jpg",
+  "kernels": [
+   "Sobel-Y",
+   "Laplacian-4",
+   "Sharpen",
+   "Gaussian-3x3"
+  ],
+  "kernel_short": [
+   "Y",
+   "L4",
+   "S",
+   "G"
+  ],
+  "weights": [
+   0.5595,
+   0.0289,
+   0.3992,
+   0.0124
+  ],
+  "dirichlet_alpha": 1.0,
+  "mid_fraction": 0.9997,
+  "out_std": 0.0362,
+  "shape": [
+   720,
+   1280
+  ]
+ },
+ {
+  "index": 127,
+  "file": "images/0127_G-L4-Y-L8.jpg",
+  "kernels": [
+   "Gaussian-3x3",
+   "Laplacian-4",
+   "Sobel-Y",
+   "Laplacian-8"
+  ],
+  "kernel_short": [
+   "G",
+   "L4",
+   "Y",
+   "L8"
+  ],
+  "weights": [
+   0.6291,
+   0.1848,
+   0.0724,
+   0.1137
+  ],
+  "dirichlet_alpha": 3.0,
+  "mid_fraction": 0.8431,
+  "out_std": 0.2019,
+  "shape": [
+   720,
+   1280
+  ]
+ }
+]
